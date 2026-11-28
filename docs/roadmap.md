@@ -5,6 +5,35 @@ provider clients, a bounded host SDK and a self-hostable App. Games own mechanic
 action adoption and execution. See [architecture](architecture.md),
 [runtime API](runtime-api.md) and [resource budgets](resource-budgets.md).
 
+## Support priorities
+
+Core, SDK and App are the supported product foundation. Minecraft Java
+through Mineflayer is the primary game integration for ongoing end-to-end
+acceptance. The server-side Java plugin and mod bridges remain available as
+optional integrations. Their individual maintenance and test gaps are
+tracked separately from the primary acceptance path.
+
+## Minecraft companion setup
+
+The 0.10.0 candidate guides a first Minecraft Java conversation on Apple
+silicon Macs. It detects known launchers, accepts user-selected launchers and
+game folders, and launches supported Prism instances directly. PollyMC with
+Java 1.20.2 and other compatible profiles receive a named Multiplayer entry
+after confirmation.
+Desktop keeps the local world and companion stories separate. New players
+can choose Veyra, Fizzik or Iona. An existing story keeps its original
+companion, identity and memory in its current workspace.
+Players can select a local model or connect an IfSoul Cloud account in their
+system browser. Cloud dialogue uses the owner's existing managed balance.
+
+Download, world readiness, player join, companion readiness and reply send
+have separate progress states. A local PollyMC run with a Java 1.20.2 client
+and an offline profile verified a private reply and factual recall after
+restart with the same world and Runa story. Licensed-client acceptance,
+persistence of the reply acknowledgement and live testing of the new roster
+remain open. Managed source and local artifacts require staged account and balance
+verification before a managed deployment.
+
 ## Host capability discovery
 
 The 0.9.0 candidate adds native capability manifests and versioned owner grants.
@@ -123,7 +152,7 @@ defense grants allow bounded choices. Provider renewal preserves approved
 connection memory. Game hosts own action adoption, movement, combat and outcome
 reporting.
 
-The App also offers server-side profiles for Citizens, Easy NPC, CustomNPCs
+The App also offers optional server-side profiles for Citizens, Easy NPC, CustomNPCs
 Unofficial and MineColonies. Operators provision a compatible server and
 approve the player and NPC before pairing. The bridge checks the runtime,
 identity and scope before processing dialogue. Independent local verification of
