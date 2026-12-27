@@ -27,12 +27,15 @@ Players can select a local model or connect an IfSoul Cloud account in their
 system browser. Cloud dialogue uses the owner's existing managed balance.
 
 Download, world readiness, player join, companion readiness and reply send
-have separate progress states. A local PollyMC run with a Java 1.20.2 client
-and an offline profile verified a private reply and factual recall after
-restart with the same world and Runa story. Licensed-client acceptance,
-persistence of the reply acknowledgement and live testing of the new roster
-remain open. Managed source and local artifacts require staged account and balance
-verification before a managed deployment.
+have separate progress states. The macOS arm64 candidate was tested with an
+isolated PollyMC Java 1.20.2 offline profile and local Ollama. Veyra answered in
+private chat, Desktop saved the reply acknowledgement, and Veyra recalled the
+same fact after restart with the same world and story. The licensed-client
+flow and native dialogue for Fizzik and Iona remain open.
+
+The built Cloud Worker passed local device sign-in and one-time starter
+balance checks with synthetic identities and an isolated ledger. Real Clerk
+sign-in in staging remains open.
 
 ## Host capability discovery
 
